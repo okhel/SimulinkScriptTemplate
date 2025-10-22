@@ -1,3 +1,3 @@
 # MATLAB–Simulink Template
 
-See full documentation in [README.pdf](README.pdf).
+See full documentation in [README.pdf](docs/README.pdf).
